@@ -1,0 +1,293 @@
+
+/* {nav-section} */
+
+.nav-img {
+    width: 1500px;
+    height: 200px;
+    object-fit: cover;
+}
+.nav-sec {
+    background-color: #F4E4D4;
+}
+.navbar {
+    padding: 20px;
+}
+.navbar-brand {
+    color: #2D3E33;
+    font-size: 2rem;
+    font-weight: 750;
+    letter-spacing: 1px;
+}
+.navbar-brand i {
+    margin-right: 10px;
+}
+.navbar-brand:hover {
+    color: #D4AF37;
+}
+.nav-link {
+    color: #555555;
+    margin-right: 10px;
+    font-weight: 500;
+    font-size: 1.1rem;
+}
+.nav-link:hover {
+    color: #D4AF37;
+}
+
+/* {Hero Section} */
+
+.video-hero {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+}
+.hero-sec {
+    background: linear-gradient(rgba(244, 228, 212, 0.7), rgba(244, 228, 212, 0.7)), 
+                url('../assets/Images/Divine\ Healer.jpg');
+    background-position: center;
+    background-size: cover;
+    min-height: 70vh;
+    width: 100%;
+    align-items: center;
+    overflow: hidden;     
+    justify-content: center;
+    padding: 50px 0;       
+}
+.hero-sub-title {
+    color: #2D3E33;
+    font-weight: 600;
+    letter-spacing: 2px;
+}
+.hero-title {
+    font-size: 3.5rem;
+    color: #2D3E33;
+    margin: 20px 0;
+}
+.hero-para {
+    max-width: 650px;
+    margin: 0 auto 30px;
+    color: #444;
+    line-height: 1.8;
+}
+.hero-btn {
+    background-color: #2D3E33;
+    color: #F4E4D4;
+    border: none;
+    padding: 12px 35px;
+    border-radius: 50px;
+    font-weight: 600;
+    transition: 0.4s;
+}
+.hero-btn:hover {
+    background-color: #D4AF37;
+    transform: translateY(-3px);
+}
+
+/* {Product Section} */
+
+.section-title {
+    color: #2D3E33;
+    font-size: 2.5rem;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+.product-card {
+    margin-top: 25px;
+    border-radius: 20px;
+    border: 1px solid;
+    border-color: #2D3E33;
+    width: 100%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    transition: 0.3s ease;
+}
+.product-card:hover{
+    transform: scale(1.02);
+}
+.product-info {
+    padding: 25px;
+    display: flex;
+    flex-direction: column;
+}
+.product-image {
+    border-radius: 20px;
+    height: 220px;
+    width: 100%;
+}
+.prod-title {
+    color: #2D3E33;
+    font-size: 1.5rem;
+    margin-top: 15px;
+}
+.prod-para {
+    color: #555555;
+    font-size: 0.90rem;
+    text-align: center;
+    margin-bottom: 20px;
+}
+.book-btn {
+    border-radius: 10px;
+    width: 100%;
+    display: inline-block;
+    background-color: #2D3E33;
+    color: #F4E4D4;
+    padding: 13px 8px;
+    margin-top: auto;
+}
+.book-btn:hover {
+    background-color: #D4AF37;
+    color: #F4E4D4;
+}
+
+/* {AboutSection} */
+
+.about-sec {
+    padding: 80px 0;
+    text-align: center;
+}
+.about-para {
+    text-align: justify;
+    justify-content: center;
+    align-items: center;
+    max-width: 800px;
+    margin-bottom: 15px;
+    margin-top: 20px;
+    line-height: 1.8;
+    margin: 20px auto 30px;
+    color: #555555;
+}
+.about-btn {
+    background-color: transparent;
+    color: #2D3E33;
+    border: 2px solid #2D3E33;
+    padding: 10px 30px;
+    border-radius: 50px;
+    font-weight: 600;
+    transition: 0.3s ease;
+}
+.about-btn:hover {
+    background-color: #2D3E33;
+    color: #F4E4D4;
+    transform: scale(1.05);
+}
+
+/* {stylesection} */
+
+.stat-sec {
+    padding: 80px 20px;
+    background-color: #2D3E33;
+    text-align: center;
+}
+.stat-number {
+   color: #D4AF37;
+   font-weight: 800;
+   font-size: 3rem;
+}
+.stat-text {
+    color: #F4E4D4;
+    font-weight: 500;
+    font-size: 1.1rem;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    margin-top: 10px;
+}
+
+/* {Footersec} */
+
+.footer-sec {
+    background-color: #2D3E33;
+    color: #F4E4D4;
+    border-top: 1px solid;
+}
+.footer-brand {
+    font-size: 2rem;
+    font-weight: 750;
+    color: #F4E4D4;
+    margin-bottom: 20px;
+    letter-spacing: 1px;
+}
+.footer-brand i {
+    color: #D4AF37;
+    margin-right: 10px;
+}
+.footer-about {
+    font-size: 0.95rem;
+    line-height: 1.6;
+    opacity: 0.8;
+    margin-bottom: 25px;
+    text-align: justify;
+}
+.social-links {
+    display: flex;
+    gap: 20px;
+    text-align: center;
+    justify-content: center;
+}
+.social-links a {
+    color: #F4E4D4;
+    font-size: 1.4rem;
+    transition: 0.4s ease;
+}
+.social-links a:hover {
+    color: #D4AF37;
+    transform: translateY(-5px);
+}
+.footer-title {
+    color: #D4AF37;
+    font-size: 1.3rem;
+    font-weight: 600;
+    margin-bottom: 30px;
+    position: relative;
+}   
+.footer-links li {
+    margin-bottom: 12px;
+}
+.footer-links a {
+    color: #F4E4D4;
+    text-decoration: none;
+    opacity: 0.8;
+    transition: 0.3s;
+}
+.footer-links a:hover {
+    opacity: 1;
+    color: #D4AF37;
+} 
+.footer-contact{
+    align-items: center;
+    display: flex;
+    flex-direction: column;
+}
+.footer-contact li {
+    margin-bottom: 15px;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+.footer-contact i {
+    color: #D4AF37;
+    font-size: 1.1rem;
+}
+.contact-link {
+    color: #F4E4D4;
+    text-decoration: none;
+    transition: 0.3s ease;
+    opacity: 0.8;
+}
+.contact-link:hover {
+    opacity: 1;
+    color: #D4AF37;
+}
+.footer-bottom p {
+    font-size: 0.9rem;
+    opacity: 0.6;
+    letter-spacing: 1px;
+}
+
+
+
+
+
+
+
+
